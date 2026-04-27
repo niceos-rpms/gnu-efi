@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gnu-efi:gnu-efi:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "binutils",
+      "gcc",
+      "make"
+    ],
+    "Provides": [
+      "gnu-efi-devel = 3.0.18-1",
+      "gnu-efi-utils = 3.0.18-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gnu-efi@3.0.18-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "06dbb9f5e56b0e32b9020e5846ec35008475306a5a8bb87b76d4aa1c185e67fa",
+  "metadata_format": 2,
+  "package_dir": "gnu-efi",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gnu-efi.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gnu-efi-3.0.18.tar.bz2",
+        "gost12": "65359f24c58aa979341b8f20be938ecc61564b53a1bc4dea76943669cc56e69f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gnu-efi-3.0.18.tar.bz2",
+        "remote_url": "https://downloads.sourceforge.net/project/gnu-efi/gnu-efi-3.0.18.tar.bz2",
+        "sha256": "7f212c96ee66547eeefb531267b641e5473d7d8529f0bd8ccdefd33cf7413f5c",
+        "size": 167567,
+        "token": "https://downloads.sourceforge.net/project/gnu-efi/gnu-efi-3.0.18.tar.bz2",
+        "wanted": "gnu-efi-3.0.18.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.0.18-1",
+    "gost12": "1fe6d7b67255594e736b6e87f60b31de0d82826d79287d07d55d9937ccb6e690",
+    "license": "BSD-2-Clause",
+    "name_tag": "gnu-efi",
+    "preprocessed_sha256": "d48c5bb594d094aaf0c81bf2f725ba4e21c813021c592027efdd3f78b9fb72b0",
+    "release": "1",
+    "sha256": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613",
+    "summary": "Development of EFI applications for the GNU platform",
+    "url": "https://sourceforge.net/projects/gnu-efi",
+    "version": "3.0.18"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "sourceforge.net"
+    ]
+  }
+}

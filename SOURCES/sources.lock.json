@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gnu-efi-3.0.18.tar.bz2",
+      "gost12": "65359f24c58aa979341b8f20be938ecc61564b53a1bc4dea76943669cc56e69f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gnu-efi-3.0.18.tar.bz2",
+      "remote_url": "https://downloads.sourceforge.net/project/gnu-efi/gnu-efi-3.0.18.tar.bz2",
+      "sha256": "7f212c96ee66547eeefb531267b641e5473d7d8529f0bd8ccdefd33cf7413f5c",
+      "size": 167567,
+      "token": "https://downloads.sourceforge.net/project/gnu-efi/gnu-efi-3.0.18.tar.bz2",
+      "wanted": "gnu-efi-3.0.18.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gnu-efi",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0.18-1",
+    "name": "gnu-efi",
+    "release": "1",
+    "version": "3.0.18"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gnu-efi.spec",
+    "gost12": "1fe6d7b67255594e736b6e87f60b31de0d82826d79287d07d55d9937ccb6e690",
+    "preprocessed_sha256": "d48c5bb594d094aaf0c81bf2f725ba4e21c813021c592027efdd3f78b9fb72b0",
+    "sha256": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "gnu-efi",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.0.18-1",
+        "old": "3.0.18-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "gnu-efi",
+        "old": "gnu-efi"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.0.18",
+        "old": "3.0.18"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "gnu-efi-3.0.18.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613",
+      "exists_in_core": true,
+      "new_sha256": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613",
+      "old_lock_sha256": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613"
+    },
+    "spec_file": "gnu-efi.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "gnu-efi",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/gnu-efi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "gnu-efi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gnu-efi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "06dbb9f5e56b0e32b9020e5846ec35008475306a5a8bb87b76d4aa1c185e67fa"
+        }
+      ],
+      "purl": "pkg:rpm/gnu-efi@3.0.18-1",
+      "type": "library",
+      "version": "3.0.18-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7f212c96ee66547eeefb531267b641e5473d7d8529f0bd8ccdefd33cf7413f5c"
+        }
+      ],
+      "name": "gnu-efi-3.0.18.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/project/gnu-efi/gnu-efi-3.0.18.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gnu-efi-3.0.18.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/gnu-efi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "gnu-efi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gnu-efi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5f900109ac2eac023613a012fe85a4bc0a2b89c8e9bfee8432b0b5350f5ae613"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "06dbb9f5e56b0e32b9020e5846ec35008475306a5a8bb87b76d4aa1c185e67fa"
+        }
+      ],
+      "purl": "pkg:rpm/gnu-efi@3.0.18-1",
+      "type": "library",
+      "version": "3.0.18-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

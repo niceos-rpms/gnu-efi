@@ -1,0 +1,11 @@
+# gnu-efi
+
+RPM package source repository for NiceOS.
+
+- Package: `gnu-efi`
+- EVR: `3.0.18-1`
+- Summary: Development of EFI applications for the GNU platform
+- Layout: `SPECS/`, `SOURCES/`, `METADATA/`, `SBOM/`
+- Large upstream source archives are intentionally not stored in this Git repository.
+- Source integrity is described by `SOURCES/sources.lock.json`, `SOURCES/sources.sha256` and `SOURCES/sources.gost` when available.
+
